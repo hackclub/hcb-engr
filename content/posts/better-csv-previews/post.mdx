@@ -1,0 +1,31 @@
+import post from '@/components/Post'
+import csvPreview from './csv-preview.png'
+
+export default post({
+  title: '📊 Evicting LibreOffice for better CSV previews',
+  slug: 'better-csv-previews',
+  category: 'improvement',
+  tags: ['receipts', 'documents', 'security'],
+  authors: ['gary'],
+  date: new Date('2026-12-09T16:00:00Z'),
+  primaryImage: csvPreview,
+  description:
+    'We replaced headless LibreOffice with an in-process Ruby gem so CSV receipts and documents preview faster, cleaner, and safely.'
+})
+
+CSV previews on HCB just got a lot cleaner, and we finally evicted LibreOffice from our servers to do it.
+
+Whenever you upload a `.csv` as a receipt or to your org's **Documents**, HCB renders a preview image so you can inspect it without downloading the file. Previously, we generated those previews by shelling out to headless LibreOffice (`soffice`), which was heavy, produced clunky spreadsheet-page renders, and meant running an external office suite on untrusted uploads.
+
+<Image
+  src={csvPreview}
+  alt="Full-size preview of an uploaded CSV file rendered as a clean table inside HCB."
+/>
+
+We've completely removed LibreOffice from HCB and replaced CSV previewing with [`csv_preview`](https://github.com/garyhtou/csv_preview), an open-source Ruby gem built on libvips and Pango.
+
+- **Readable tables**: Crisp PNG previews of the first 20 rows in receipt thumbnails, the full-size receipt modal, **Documents**, and the v4 API's `preview_url`.
+- **Faster and safer**: Runs completely in-process with zero external subprocesses, and caps reads at the first 256 KiB so huge CSVs preview quickly without loading the whole file.
+- **No broken history**: Existing cached CSV previews can be regenerated cleanly in place with no broken placeholders.
+
+One honest trade-off: with LibreOffice gone, Office documents (`.docx`, `.xlsx`, `.pptx`) no longer generate preview images and now show a clean file-type placeholder instead.
