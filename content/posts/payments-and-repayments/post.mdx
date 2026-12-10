@@ -1,0 +1,37 @@
+import post from '@/components/Post'
+import transferTypes from './transfer-types.png'
+import repaidBy from './repaid-by.png'
+
+export default post({
+  title: '🔄 Payments and repayments for HCB transfers',
+  slug: 'payments-and-repayments',
+  category: 'new',
+  tags: ['transfers', 'accounting', 'ledger'],
+  authors: ['anish'],
+  date: new Date('2026-12-09T21:00:00Z'),
+  primaryImage: transferTypes,
+  description:
+    'HCB transfers now let you tag org-to-org payments, link repayments to exact expenses, and keep your books accurate.'
+})
+
+HCB transfers aren't one-size-fits-all anymore. Previously, every org-to-org transfer landed on your books as a generic internal transfer. If Org A bought supplies for Org B and Org B paid them back, Org A's books counted both an expense *and* revenue, while Org B only saw an uncategorized transfer.
+
+When you start a new HCB transfer from your Transfers page, you'll now choose from three transfer types:
+
+<Image
+  src={transferTypes}
+  alt="HCB transfer form showing the Repayment, Internal transfer, and Payment options."
+/>
+
+- **Repayment**: Pay an org back for expenses they covered. Pick one or more expenses (even pending ones) from their ledger, or hit **Repay this** in any expense's `...` menu. Selecting multiple expenses creates one transfer per expense so your side inherits each exact category.
+- **Internal transfer**: Share funds, like funding a sub-organization or moving leftover money. Receipts stay optional, and both sides remain internal transfers.
+- **Payment**: Pay another HCB org for goods or services like t-shirts or a venue. Pick a real spending category and both sides get categorized with it.
+
+Your books stay clean automatically. Both halves of a repayment are excluded from the recipient's revenue and expense totals (with no fiscal sponsorship fees), original categories restore automatically if a repayment is rejected, and multi-org Statements of Activity won't double-count transfers between included orgs.
+
+Already received a deposit that paid back an expense? Open either settled transaction's `...` menu and choose **Mark as repaid** or **Mark as a repayment** to link exact-amount matches retroactively. You'll see a preview of the accounting impact before confirming, and once paired, both transactions show **Repaid by** and **Repays** links on their detail pages.
+
+<Image
+  src={repaidBy}
+  alt="Transaction detail view showing a Repaid by link connecting an expense to its repayment."
+/>
