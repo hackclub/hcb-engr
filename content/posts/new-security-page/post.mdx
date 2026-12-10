@@ -1,0 +1,27 @@
+import post from '@/components/Post'
+import securitySettings from './security-settings.png'
+
+export default post({
+  title: '🔐 Security settings, simplified',
+  slug: 'new-security-page',
+  category: 'improvement',
+  tags: ['security', 'design'],
+  authors: ['luke'],
+  date: new Date('2026-12-09T15:00:00Z'),
+  primaryImage: securitySettings,
+  description:
+    'Your security settings page is now split into two focused sections, and you can turn on 2FA without adding a phone number first.'
+})
+
+We redesigned your [security settings](https://hcb.hackclub.com/my/settings/security) into two focused sections: **Two-factor authentication** and **Sessions**.
+
+You can now turn on two-factor authentication without verifying a phone number first. The toggle sits right at the top beside a live checklist for SMS, authenticator apps, and security keys with quick links to set each one up. If SMS is your only second factor, a safeguard stops you from accidentally locking yourself out when changing your phone number.
+
+<Image
+  src={securitySettings}
+  alt="The redesigned Security settings page on HCB showing the Two-factor authentication toggle, live method checklist, and Authenticator app card."
+/>
+
+Authenticator app, security keys, and backup codes now live in uniform cards where setup and code generation happen right in place instead of bouncing you to another page, with all of your registered keys in one list. Below that, **Sessions** groups your auto-sign-out timer, active browser and app sessions, recently signed-out sessions, and **Sign out everywhere else**.
+
+Check out your setup anytime in [your security settings](https://hcb.hackclub.com/my/settings/security)!
