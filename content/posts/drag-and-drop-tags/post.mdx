@@ -1,0 +1,23 @@
+import post from '@/components/Post'
+import tagsReorder from './tags-reorder.png'
+
+export default post({
+  title: '🏷️ Drag and drop to reorder your tags',
+  slug: 'drag-and-drop-tags',
+  category: 'improvement',
+  tags: ['ledger', 'design'],
+  authors: ['luke'],
+  date: new Date('2026-12-09T12:00:00Z'),
+  primaryImage: tagsReorder,
+  description:
+    'Put your most-used transaction tags at the top by dragging them into any custom order in Settings.'
+})
+
+You can now drag and drop your [transaction tags](/posts/transaction-tags) into any order in your organization's Tags settings. Just grab the handle on a tag card and move your favorites to the top. It works smoothly on touch screens too.
+
+<Image
+  src={tagsReorder}
+  alt="Tags settings page on HCB showing transaction tags with drag handles for reordering."
+/>
+
+Your custom order carries everywhere tags appear across HCB: your Tags settings, transaction "Add tag" menus and detail pages, and the ledger's Tag filter. New tags land at the bottom so they won't disturb your list. Deleting a tag from settings also now asks for confirmation first, showing how many transactions it'll be removed from if it's in use, and updates the list right away.
