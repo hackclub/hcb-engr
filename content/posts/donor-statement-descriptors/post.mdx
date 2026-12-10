@@ -1,0 +1,33 @@
+import post from '@/components/Post'
+import donorThankYou from './donor-thank-you.png'
+import settingsDescriptor from './settings-descriptor.png'
+
+export default post({
+  title: "🧾 Show donors what'll appear on their card statement",
+  slug: 'donor-statement-descriptors',
+  category: 'improvement',
+  tags: ['donations', 'receive-money'],
+  authors: ['luke'],
+  date: new Date('2026-12-09T14:00:00Z'),
+  primaryImage: donorThankYou,
+  description:
+    'Donors now see the exact HCB* statement descriptor right after donating and in their receipt email, cutting down on confusion and accidental disputes.'
+})
+
+Ever had a donor ask what `HCB*` is on their card bill, or accidentally dispute their own donation?
+
+HCB now shows donors the exact statement descriptor (like `HCB* Hack Club`) right after they donate, on one-time and recurring thank-you pages and in every donor receipt email.
+
+<Image
+  src={donorThankYou}
+  alt="An HCB post-donation thank-you page showing the exact HCB* statement descriptor that will appear on the donor's card statement."
+/>
+
+Organizers can preview their exact descriptor in your organization's **Donations** settings (or the **Settings** modal on the Donations page). If your organization's name is longer than 16 characters, you can customize what appears on statements by setting a 16-character **nickname** in **Organization** settings. Just keep in mind that changing it updates what future donor statements will say, while existing recurring donations keep their original descriptor and non-card payment methods may simply show `HCB`.
+
+<Image
+  src={settingsDescriptor}
+  alt="HCB Donations settings tab showing an organization's exact HCB* donor statement descriptor and how to customize it with a nickname."
+/>
+
+Fewer confused donors and fewer accidental chargebacks for your team!
