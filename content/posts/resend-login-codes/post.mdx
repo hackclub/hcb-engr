@@ -1,0 +1,25 @@
+import post from '@/components/Post'
+import resendCode from './resend-code.png'
+
+export default post({
+  title: '🔁 Resend login codes without starting over',
+  slug: 'resend-login-codes',
+  category: 'improvement',
+  tags: ['security'],
+  authors: ['byteatatime'],
+  date: new Date('2026-12-09T13:00:00Z'),
+  primaryImage: resendCode,
+  description:
+    'You can now resend email and SMS login codes right from the verification screen after a 30-second countdown.'
+})
+
+Waiting on a login code that got stuck in spam or never arrived? You no longer have to go back and start your sign-in over from scratch.
+
+Now both the email and SMS verification screens include a **Resend code** button tucked right inside the code input. After a 30-second countdown, click it to get a fresh code without leaving the page.
+
+<Image
+  src={resendCode}
+  alt="HCB login code input showing the Resend code button tucked inside the field."
+/>
+
+For security, resending an email login code invalidates any earlier unused codes so only the newest one works, with a 60-second cooldown if you request too many in a row.
