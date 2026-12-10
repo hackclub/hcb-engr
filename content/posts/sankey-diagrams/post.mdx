@@ -1,0 +1,35 @@
+import post from '@/components/Post'
+import sankeyFlow from './sankey-flow.png'
+import sankeyDark from './sankey-dark.png'
+
+export default post({
+  title: '🌊 See where your money flows with Sankey diagrams',
+  slug: 'sankey-diagrams',
+  category: 'new',
+  tags: ['accounting', 'design'],
+  authors: ['aram'],
+  date: new Date('2026-12-09T20:00:00Z'),
+  primaryImage: sankeyFlow,
+  description:
+    'Your organization Home page now has an interactive Sankey diagram of your money flow, plus faster year-by-year Insights filters.'
+})
+
+Open the **Insights** section on your organization's Home page to see a new interactive **Flow** Sankey diagram of your finances.
+
+<Image
+  src={sankeyFlow}
+  alt="The Flow card in HCB Insights displaying a Sankey diagram of income sources flowing into card spending categories, transfers, fees, and balance."
+/>
+
+Reading left to right, it traces money from income sources like donations, invoices, and check deposits through your organization into card spending categories, transfers, and fees, plus a **Balance** node showing what stayed in (or came out of) your balance.
+
+Above the chart sit your Net cashflow, Money in, and Money out totals for the selected period. Signed-in organizers can click **Money in** or **Money out** to jump straight to the ledger pre-filtered to that exact timeframe and direction.
+
+Hover any bar or ribbon to highlight connected flows and see exact dollar amounts and percentages. On mobile, the chart collapses into a compact layout, and it works in dark mode and on public Transparency Mode pages with a screen-reader table underneath.
+
+<Image
+  src={sankeyDark}
+  alt="HCB's Sankey diagram in dark mode with a flow highlighted on hover to display exact dollar amounts and percentages."
+/>
+
+We also upgraded the **Insights** timeframe menu: switch between All time, Past year, Past month, or any calendar year with at least 10 transactions, and every Insights chart updates in place without reloading the page.
