@@ -1,0 +1,27 @@
+import post from '@/components/Post'
+import wireTracking from './wire-tracking.png'
+
+export default post({
+  title: '🛰️ Track your international wires live',
+  slug: 'wire-tracking',
+  category: 'new',
+  tags: ['transfers', 'reimbursements'],
+  authors: ['matt'],
+  date: new Date('2026-12-09T22:00:00Z'),
+  primaryImage: wireTracking,
+  description:
+    'Follow your international wires hop by hop across the SWIFT network with a live tracking page you can share with recipients.'
+})
+
+Sending an [international wire](/posts/wires) used to mean clicking send and guessing where it went. Once a wire entered the SWIFT network, it was hard to tell how long it had been in transit, whether intermediary banks took fees, or why a bank rejected it.
+
+Every international wire sent from HCB now tracks its UETR (SWIFT's Unique End-to-end Transaction Reference) with a live **Track your wire** page.
+
+<Image
+  src={wireTracking}
+  alt="HCB Track your wire page showing delivery progress, intermediary bank fees, UETR, and hop-by-hop SWIFT bank timeline."
+/>
+
+You get live delivery status, a three-step progress stepper, clear rejection or recall callouts, and a money flow breakdown whenever intermediary banks deduct fees along the way. Below that sits the full hop-by-hop SWIFT timeline with your copyable UETR, bank BIC codes, country flags, timestamps, and FX rates.
+
+When you notify a recipient by email, it automatically includes a tracking link valid for 90 days (no HCB account needed). Organizers can also copy a fresh link anytime from the **Tracking link** row on the wire's transaction page, and reimbursement recipients paid by wire get a **Track wire** button right in their report header.
