@@ -1,0 +1,33 @@
+import post from '@/components/Post'
+import contactsDirectory from './contacts-directory.png'
+import contactDetail from './contact-detail.png'
+
+export default post({
+  title: '📇 Keep track of everyone you invoice',
+  slug: 'invoice-contacts',
+  category: 'new',
+  tags: ['invoices', 'receive-money'],
+  authors: ['aram'],
+  date: new Date('2026-12-09T17:00:00Z'),
+  primaryImage: contactsDirectory,
+  description:
+    'Sponsors are now contacts across HCB, with a new searchable directory to view and edit everyone your organization invoices.'
+})
+
+Not everyone you invoice is a sponsor. Organizations on HCB bill schools, venues, partners, and vendors all the time, so we've renamed **sponsors** to **contacts** across HCB (including the [invoice form](/posts/new-invoice-ui) and CSV exports) and built a dedicated directory for everyone you've billed. Old `/sponsors` links still redirect automatically.
+
+<Image
+  src={contactsDirectory}
+  alt="The Contacts directory on HCB listing each invoice contact's name, email, invoice count, last invoiced date, and total invoiced."
+/>
+
+Click **Contacts** on your Invoices page to open the directory. You can search across everyone you've billed and scan each contact's email, invoice count, last invoiced date, and total invoiced at a glance.
+
+Open any contact to see their mailing address and full invoice history. Org members and up can edit their details or send a new invoice right from there, and edits sync with Stripe across their HCB invoices. You can also jump straight to a contact from any invoice's transaction page.
+
+<Image
+  src={contactDetail}
+  alt="An individual contact page on HCB showing their email, mailing address, invoice history, and Send an invoice and Edit buttons."
+/>
+
+Your contacts stay private to your team and never appear in Transparency Mode. We hope this makes managing your billing relationships a whole lot smoother!
