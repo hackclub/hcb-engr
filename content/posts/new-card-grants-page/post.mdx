@@ -1,0 +1,37 @@
+import post from '@/components/Post'
+import grantHero from './grant-hero.png'
+import grantControls from './grant-controls.png'
+
+export default post({
+  title: '🎁 Card grants just got a whole lot clearer',
+  slug: 'new-card-grants-page',
+  category: 'improvement',
+  tags: ['cards', 'spending-controls', 'design'],
+  authors: ['manu'],
+  date: new Date('2026-12-09T19:00:00Z'),
+  primaryImage: grantHero,
+  description:
+    'We rebuilt card grant pages from scratch so recipients know exactly how to spend their grant and organizers can manage them faster.'
+})
+
+Grant recipients kept asking the same questions: *Can HCB change my limit? Is the card's expiry my deadline? What do I do next?* So we rebuilt the card grant and pre-authorization pages from scratch to answer them up front.
+
+At the top of every grant, you'll see your remaining balance, a progress bar, and a spend-by countdown, plus clear status banners when a grant is frozen, canceled, or expired. Active grants walk recipients through three simple steps:
+
+1. **What you can spend it on**: Check allowed merchants and categories, with a clear note that the granting organization sets your limits, not HCB.
+2. **Pay with your card**: Reveal your card details right on the page, copy your card and billing info in one click, and get a reminder that the card's checkout expiry isn't your spend-by deadline.
+3. **Upload a receipt**: Every purchase requires a receipt, so you know what to do right after checkout.
+
+<Image
+  src={grantHero}
+  alt="Redesigned HCB card grant page showing the remaining balance progress bar, Spend it by countdown, instructions, and Step 1 spending rules."
+/>
+
+Need to pause spending, switch to a reimbursement (if your org allows it), or return money you don't need? Those actions now live right on the page in plain English alongside common questions and a direct contact button for the granting org.
+
+Organizers get a streamlined management view too, with spending controls, card details, transactions, and a copyable recipient email front and center. Pre-authorization pages share the same cleaner hero and three-step submission flow.
+
+<Image
+  src={grantControls}
+  alt="Plain-language card grant controls, Common questions section, and granting-organization contact button on HCB."
+/>
