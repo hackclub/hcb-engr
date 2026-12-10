@@ -1,0 +1,42 @@
+import post from '@/components/Post'
+import ledgerImg from './ledger.png'
+import ledgerPopoverImg from './ledger-popover.png'
+
+export default post({
+  title: '⚡ Meet the new HCB ledger',
+  slug: 'new-ledger',
+  category: 'new',
+  tags: ['ledger', 'accounting', 'mobile'],
+  authors: ['luke', 'ian', 'gary', 'sam'],
+  date: new Date('2026-12-09T23:00:00Z'),
+  primaryImage: ledgerImg,
+  description:
+    "After a year-long rewrite, HCB's faster, mobile-ready transactions ledger is now the default everywhere."
+})
+
+For the past year, we've been rebuilding the heart of HCB: the transactions ledger. Both the data model and UI got a ground-up rewrite, and starting today, the new ledger is the default everywhere you check transactions, from your organization's Transactions page to card grants, Stripe cards, account numbers, Receipts, and your home page.
+
+<Image
+  src={ledgerImg}
+  alt="The new HCB transactions ledger showing search, filter controls, custom-ordered tags, and receipt and comment badges."
+/>
+
+## What's new for organizers
+
+- **Way faster loads**: A unified query engine and lazy-loaded row tag menus keep even massive ledgers snappy.
+- **Made for your phone**: On narrow screens, rows collapse into a compact 3-column layout with the icon, memo, date/status subtitle, and amount so checking spending on mobile feels natural.
+- **Faster inline workflows**: Shift+Click any memo right in the table to rename it in place, drag and drop receipts straight onto a row, or pin important transactions to the top. Clicking a row opens a slide-over transaction popover so you never lose your spot, with live-updating receipt and comment badges and AI memo suggestions from uploaded receipts.
+- **Better filtering and exports**: Press `/` to search, or stack filters from the tabbed Add filter menu (including custom-ordered [tags](/posts/transaction-tags), an inline date range picker, categories, merchants, and missing receipts). Clear individual chips in one click, or export CSV, JSON, Ledger, and Monthly statements.
+
+<Image
+  src={ledgerPopoverImg}
+  alt="The new HCB ledger with the slide-over transaction popover open, showing transaction details and an uploaded receipt thumbnail."
+/>
+
+## How we rebuilt it under the hood
+
+The classic transactions page stitched together four separate models across multiple transaction engines at render time. That setup caused N+1 queries, let the UI drift between organizations and card grants, and broke running balances whenever you filtered.
+
+Now every organization and card grant has a primary `Ledger` made of `Ledger::Item` rows with denormalized counts and statuses, all served through a single composable `Ledger::Query` engine. Lazy-loading row tag menus alone brought a 100-row Hack Club HQ ledger page down from ~18 seconds to ~4.3 seconds and cut SQL queries from 4,296 to 1,066. For auditors who opt into Running balances, PostgreSQL computes them with a SQL window function over the full ledger, so the numbers stay exact even while search or tag filters are active.
+
+If anything feels off or you have ideas for what we should tackle next, drop us a note at [hcb@hackclub.com](mailto:hcb@hackclub.com)!
