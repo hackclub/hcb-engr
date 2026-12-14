@@ -1,0 +1,19 @@
+import post from '@/components/Post.js'
+import crop from './crop.png'
+
+export default post({
+  title: '✂️ Crop your donation header image',
+  slug: 'crop-donation-header-images',
+  category: 'improvement',
+  tags: ["donations"],
+  authors: ["aram"],
+  date: new Date("2026-12-14"),
+  primaryImage: crop,
+  description: "Crop and zoom your donation page's header image without leaving HCB."
+})
+
+Header images rarely come in the perfect shape. Now you can crop and zoom yours right on your donation page!
+
+Hit **Crop** on your header image, drag it into place, zoom with the slider, and save. No image editor required. ✨
+
+<Image src={crop} alt="Cropping a donation page header image, with a zoom slider and Reset, Cancel, and Save buttons" />
