@@ -1,0 +1,28 @@
+import post from '@/components/Post.js'
+import primaryImage from './crop.png'
+import toolbar from './toolbar.png'
+
+export default post({
+  title: "✂️ Crop your donation page banner",
+  slug: 'donation-header-crop',
+  category: 'improvement',
+  tags: ["donations"],
+  authors: ["aram"],
+  date: new Date("2026-12-14"),
+  primaryImage,
+  description: "You can now crop and zoom your donation page's banner image right from the page, and donation settings save automatically."
+})
+
+Ever uploaded a banner to your donation page, only to have it cut off someone's head? 😬 You can now crop and zoom your banner right from the donation page.
+
+Hit **Crop** in the top-left corner of the banner:
+
+<Image src={toolbar} alt="The banner toolbar on a donation page, with Replace, Crop, and remove buttons" />
+
+Then drag the image to reposition it, use the slider to zoom in, and hit **Save**. **Reset** puts it back to the default.
+
+<Image src={primaryImage} alt="Cropping a donation page banner, with a zoom slider and Reset, Cancel, and Save buttons" />
+
+## Donation settings now save automatically
+
+While we were at it, the donation settings page now saves your changes as you make them, so there's no more save button to forget. 💾
