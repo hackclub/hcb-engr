@@ -1,9 +1,12 @@
+import Screenshot from '@/components/Screenshot'
+import popover from './popover.png'
 import post from '@/components/Post.js'
 
 export default post({
   title: "🪟 Popovers are here",
   slug: 'popovers',
   category: 'improvement',
+  primaryImage: popover,
   tags: ["design", "ledger", "invoices"],
   authors: ["manu"],
   date: new Date("2026-11-05"),
@@ -16,4 +19,4 @@ Pages across HCB, like transactions and invoices, now open right on top of what 
 
 When you're done, just close the popover and you'll be right back where you left off. 💫
 
-![](https://cdn.hackclub.com/01a1b363-6003-7e20-9e61-0f455aa32a19/snapzy_clipboard_f954ca88-a880-46fd-80e4-e9bbdeb82a59.png)
+<Screenshot src={popover} alt="HCB card charge details open over the ledger, with receipt upload and comment controls." />
