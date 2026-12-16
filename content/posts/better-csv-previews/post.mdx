@@ -1,3 +1,4 @@
+import Screenshot from '@/components/Screenshot'
 import post from '@/components/Post'
 import csvPreview from './csv-preview.png'
 
@@ -17,7 +18,7 @@ CSV previews on HCB just got a lot cleaner, and we finally evicted LibreOffice f
 
 Whenever you upload a `.csv` as a receipt or to your org's **Documents**, HCB renders a preview image so you can inspect it without downloading the file. Previously, we generated those previews by shelling out to headless LibreOffice (`soffice`), which was heavy, produced clunky spreadsheet-page renders, and meant running an external office suite on untrusted uploads.
 
-<Image
+<Screenshot
   src={csvPreview}
   alt="Full-size preview of an uploaded CSV file rendered as a clean table inside HCB."
 />
