@@ -1,3 +1,4 @@
+import Screenshot from '@/components/Screenshot'
 import post from '@/components/Post'
 import transferTypes from './transfer-types.png'
 import repaidBy from './repaid-by.png'
@@ -18,7 +19,7 @@ HCB transfers aren't one-size-fits-all anymore. Previously, every org-to-org tra
 
 When you start a new HCB transfer from your Transfers page, you'll now choose from three transfer types:
 
-<Image
+<Screenshot
   src={transferTypes}
   alt="HCB transfer form showing the Repayment, Internal transfer, and Payment options."
 />
@@ -31,7 +32,7 @@ Your books stay clean automatically. Both halves of a repayment are excluded fro
 
 Already received a deposit that paid back an expense? Open either settled transaction's `...` menu and choose **Mark as repaid** or **Mark as a repayment** to link exact-amount matches retroactively. You'll see a preview of the accounting impact before confirming, and once paired, both transactions show **Repaid by** and **Repays** links on their detail pages.
 
-<Image
+<Screenshot
   src={repaidBy}
   alt="Transaction detail view showing a Repaid by link connecting an expense to its repayment."
 />
