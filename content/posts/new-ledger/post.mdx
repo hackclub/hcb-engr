@@ -1,3 +1,4 @@
+import Screenshot from '@/components/Screenshot'
 import post from '@/components/Post'
 import ledgerImg from './ledger.png'
 import ledgerPopoverImg from './ledger-popover.png'
@@ -16,7 +17,7 @@ export default post({
 
 For the past year, we've been rebuilding the heart of HCB: the transactions ledger. Both the data model and UI got a ground-up rewrite, and starting today, the new ledger is the default everywhere you check transactions, from your organization's Transactions page to card grants, Stripe cards, account numbers, Receipts, and your home page.
 
-<Image
+<Screenshot
   src={ledgerImg}
   alt="The new HCB transactions ledger showing search, filter controls, custom-ordered tags, and receipt and comment badges."
 />
@@ -28,7 +29,7 @@ For the past year, we've been rebuilding the heart of HCB: the transactions ledg
 - **Faster inline workflows**: Shift+Click any memo right in the table to rename it in place, drag and drop receipts straight onto a row, or pin important transactions to the top. Clicking a row opens a slide-over transaction popover so you never lose your spot, with live-updating receipt and comment badges and AI memo suggestions from uploaded receipts.
 - **Better filtering and exports**: Press `/` to search, or stack filters from the tabbed Add filter menu (including custom-ordered [tags](/posts/transaction-tags), an inline date range picker, categories, merchants, and missing receipts). Clear individual chips in one click, or export CSV, JSON, Ledger, and Monthly statements.
 
-<Image
+<Screenshot
   src={ledgerPopoverImg}
   alt="The new HCB ledger with the slide-over transaction popover open, showing transaction details and an uploaded receipt thumbnail."
 />
