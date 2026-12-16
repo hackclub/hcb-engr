@@ -1,3 +1,4 @@
+import Screenshot from '@/components/Screenshot'
 import post from '@/components/Post'
 import sankeyFlow from './sankey-flow.png'
 import sankeyDark from './sankey-dark.png'
@@ -16,7 +17,7 @@ export default post({
 
 Open the **Insights** section on your organization's Home page to see a new interactive **Flow** Sankey diagram of your finances.
 
-<Image
+<Screenshot
   src={sankeyFlow}
   alt="The Flow card in HCB Insights displaying a Sankey diagram of income sources flowing into card spending categories, transfers, fees, and balance."
 />
@@ -27,7 +28,7 @@ Above the chart sit your Net cashflow, Money in, and Money out totals for the se
 
 Hover any bar or ribbon to highlight connected flows and see exact dollar amounts and percentages. On mobile, the chart collapses into a compact layout, and it works in dark mode and on public Transparency Mode pages with a screen-reader table underneath.
 
-<Image
+<Screenshot
   src={sankeyDark}
   alt="HCB's Sankey diagram in dark mode with a flow highlighted on hover to display exact dollar amounts and percentages."
 />
