@@ -1,0 +1,22 @@
+import Screenshot from '@/components/Screenshot'
+import popover from './popover.png'
+import post from '@/components/Post.js'
+
+export default post({
+  title: "🪟 Popovers are here",
+  slug: 'popovers',
+  category: 'improvement',
+  primaryImage: popover,
+  tags: ["design", "ledger", "invoices"],
+  authors: ["manu"],
+  date: new Date("2026-11-05"),
+  description: "Popovers are now enabled for everyone, so pages like transactions and invoices open right on top of what you're looking at instead of taking you somewhere else."
+})
+
+Popovers are now enabled for everyone! 🎉
+
+Pages across HCB, like transactions and invoices, now open right on top of what you're looking at instead of taking you somewhere else. From there, you can upload receipts, leave comments, and hop around without losing your place.
+
+When you're done, just close the popover and you'll be right back where you left off. 💫
+
+<Screenshot src={popover} alt="HCB card charge details open over the ledger, with receipt upload and comment controls." />
