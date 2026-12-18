@@ -1,0 +1,39 @@
+import post from '@/components/Post.js'
+import mcpIntegration from './mcp-integration.png'
+import mcpConsent from './mcp-consent.png'
+
+export default post({
+  title: '🔌 Connect HCB to your AI assistant with MCP',
+  slug: 'mcp-server',
+  category: 'new',
+  tags: ['api', 'receipts', 'ledger'],
+  authors: ['mohamad', 'luke'],
+  date: new Date('2026-12-16T20:00:00Z'),
+  primaryImage: mcpIntegration,
+  description:
+    'Connect Claude, ChatGPT, Claude Code, Cursor, and other AI assistants to your HCB account to check balances, search transactions, and upload receipts.'
+})
+
+Starting today, you can connect AI assistants like Claude, ChatGPT, Claude Code, and Cursor to your HCB account using our new [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server at `https://hcb.hackclub.com/mcp`.
+
+<Image
+  src={mcpIntegration}
+  alt="The HCB MCP server card in organization Settings → Integrations showing the copyable server URL https://hcb.hackclub.com/mcp and a Setup guide button."
+/>
+
+Once connected, your assistant can check your organizations and available balances, search and filter transactions across one or all of your organizations by memo, amount, date, status, or category, and find which of your card charges are still missing receipts. You can also upload receipts directly to a transaction or to your [Receipt Bin](/posts/receipt-bin-280777).
+
+## How to connect
+
+To get started, add `https://hcb.hackclub.com/mcp` as a custom connector or MCP server in your AI app. You can also copy the URL anytime from your organization's [**Settings → Integrations** page](https://hcb.hackclub.com/org/settings/integrations), or follow our [setup guide](https://help.hcb.hackclub.com/en/articles/19098606-how-do-i-connect-my-ai-assistant-to-hcb) for step-by-step instructions.
+
+Next, sign in with your HCB account and click **Connect**. No API keys required. From there, you can start asking questions like *"Which of my card charges are missing receipts?"* or *"How much did we spend on food this year?"*
+
+<Image
+  src={mcpConsent}
+  alt="HCB OAuth consent screen asking to connect an AI app to your HCB account, showing it can view transactions and team members, upload receipts, and will redirect back to claude.ai."
+/>
+
+Your assistant can only read your transactions and team members, and upload receipts. It can never send money or make changes to your account. Before connecting, HCB shows you which app is requesting access. You can disconnect it anytime from your [security settings](https://hcb.hackclub.com/my/settings/security) under **Sessions**.
+
+We hope this makes it easier to stay on top of your organization's finances and receipts. Have ideas for what you'd like to do with HCB over MCP next? Let us know at [hcb@hackclub.com](mailto:hcb@hackclub.com)!
