@@ -106,6 +106,7 @@ export function PostTags({ tags, category, filterOnClick }) {
         {tags.includes('invoices') && <Tag filterOnClick={filterOnClick}>Invoices</Tag>}
         {tags.includes('donations') && <Tag filterOnClick={filterOnClick}>Donations</Tag>}
         {tags.includes('transfers') && <Tag filterOnClick={filterOnClick}>Transfers</Tag>}
+        {tags.includes('payments') && <Tag filterOnClick={filterOnClick}>Payments</Tag>}
         {tags.includes('accounting') && <Tag filterOnClick={filterOnClick}>Accounting</Tag>}
         {tags.includes('receive-money') && <Tag filterOnClick={filterOnClick}>Receive Money</Tag>}
         {tags.includes('organizations') && <Tag filterOnClick={filterOnClick}>Organizations</Tag>}
